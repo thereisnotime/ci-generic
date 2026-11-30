@@ -16,7 +16,7 @@ ghcr.io/thereisnotime/ci-generic:latest
 
 **Compressed size:** 1.31GB (what each node downloads)
 
-**Current digest:** `sha256:b23d7e8f554bfc34319e1b660446bc0d755cd4f61b7ac82a38ef9ff1cb565159`
+**Current digest:** `sha256:12c5e639237e52d96a0cc79ec94043f155ddca9314912e616dbdc3b98aa85f64`
 
 | Tool | Version | Installed via |
 |---|---|---|
